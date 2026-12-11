@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { Environment, Lightformer } from "@react-three/drei";
+import { Canvas, useFrame, useThree } from "@react-three/fiber/legacy";
+import { Environment, Lightformer } from "@react-three/drei/legacy";
 import * as THREE from "three";
 import { gsap } from "../lib/motion";
 
@@ -104,7 +104,7 @@ const Sculpture = ({ reduced, quality }: Pick<Props, "reduced" | "quality">) => 
     const root = group.current;
     if (!root) return;
 
-    const time = state.clock.elapsedTime;
+    const time = state.elapsed;
     const progress = intro.current.value;
     const eased = 0.25 + 0.75 * progress;
     const lift = scroll.current;
