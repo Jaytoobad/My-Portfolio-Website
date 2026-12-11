@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
-import { Canvas, useFrame } from "@react-three/fiber/legacy";
-import { Environment, Lightformer, OrbitControls } from "@react-three/drei/legacy";
+import { Canvas, useFrame } from "@react-three/fiber";
+import { Environment, Lightformer, OrbitControls } from "@react-three/drei";
 import * as THREE from "three";
 
 type Shape = "knot" | "crystal" | "ring";
