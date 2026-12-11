@@ -103,10 +103,9 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--grey);
 }
 .contact__pending {
@@ -120,10 +119,9 @@
   margin-top: clamp(4rem, 9vw, 8rem);
   padding-block: 1.5rem;
   border-top: 1px solid var(--line);
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--grey);
 }
 

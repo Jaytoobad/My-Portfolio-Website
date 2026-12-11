@@ -55,7 +55,7 @@
   color: rgba(244, 240, 232, 0.72);
 }
 .project__note {
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.8rem;
   color: var(--grey);
 }
@@ -75,10 +75,9 @@
   align-items: center;
   gap: 0.55rem;
   padding: 0.3rem 0.7rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   border: 1px solid var(--line);
   color: var(--warm);
 }
@@ -120,9 +119,9 @@
 }
 .chips li {
   padding: 0.25rem 0.7rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--grey);
   border: 1px solid var(--line);
 }
@@ -153,9 +152,9 @@
   background: repeating-linear-gradient(135deg, transparent 0 14px, rgba(244, 240, 232, 0.03) 14px 15px);
 }
 .slot__placeholder small {
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.68rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 

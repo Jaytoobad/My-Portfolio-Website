@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ArrowDownRight, ArrowUpRight, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { gsap, useGraphics, useIdleReady, useQualityTier, useReducedMotion } from "../lib/motion";
 import "../styles/hero.css";
 
@@ -87,10 +87,10 @@ export const Hero = () => {
 
         <div className="hero__actions">
           <a className="btn btn--solid" href="#work">
-            Selected work <ArrowDownRight size={18} aria-hidden="true" />
+            Selected work
           </a>
           <a className="btn" href="#contact">
-            Get in touch <ArrowUpRight size={18} aria-hidden="true" />
+            Get in touch
           </a>
         </div>
       </div>

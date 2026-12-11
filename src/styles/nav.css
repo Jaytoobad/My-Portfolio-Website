@@ -30,7 +30,7 @@
   height: 2.25rem;
   background: var(--lime);
   color: var(--bg);
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.8rem;
   font-weight: 500;
 }
@@ -42,10 +42,9 @@
 .nav__links {
   display: flex;
   gap: clamp(1.25rem, 2.5vw, 2.5rem);
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 .nav__links a {
   position: relative;

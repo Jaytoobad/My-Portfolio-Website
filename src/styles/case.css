@@ -19,10 +19,9 @@
   padding: 0 1.1rem;
   background: var(--bg);
   border: 1px solid var(--line);
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 .case__close:hover {
   border-color: var(--lime);

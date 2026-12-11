@@ -1,5 +1,4 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ArrowUpRight, Check, Copy } from "lucide-react";
 import { gsap, useCoarsePointer, useReducedMotion } from "../lib/motion";
 import { CONTACT } from "../content/profile";
 import "../styles/contact.css";
@@ -104,18 +103,17 @@ export const Contact = () => {
           <div className="contact__actions">
             {enquiry ? (
               <a className="btn btn--solid" href={enquiry}>
-                Email me <ArrowUpRight size={18} aria-hidden="true" />
+                Email me
               </a>
             ) : null}
             {address ? (
               <button className="btn" type="button" onClick={copyEmail}>
                 {copied ? "Copied" : "Copy email"}
-                {copied ? <Check size={18} aria-hidden="true" /> : <Copy size={18} aria-hidden="true" />}
               </button>
             ) : null}
             {whatsapp ? (
               <a className="btn" href={whatsapp} target="_blank" rel="noopener noreferrer">
-                Chat on WhatsApp <ArrowUpRight size={18} aria-hidden="true" />
+                Chat on WhatsApp
               </a>
             ) : null}
           </div>
@@ -129,7 +127,7 @@ export const Contact = () => {
                 <a href={link.href} target={link.href?.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer">
                   <span>{link.label}</span>
                   <span className="contact__value">
-                    {link.display ?? "Open"} <ArrowUpRight size={16} aria-hidden="true" />
+                    {link.display ?? "Open"}
                   </span>
                 </a>
               </li>

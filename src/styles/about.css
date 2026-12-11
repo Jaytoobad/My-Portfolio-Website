@@ -58,10 +58,9 @@
 }
 .tags li {
   padding: 0.4rem 0.85rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   border: 1px solid var(--line);
 }
 
@@ -103,10 +102,9 @@
 }
 .level {
   align-self: flex-start;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--bg);
   background: #8a9a47;
   padding: 0.2rem 0.55rem;
@@ -214,9 +212,9 @@
   border-top: 1px solid var(--line);
 }
 .approach__num {
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.05em;
   color: var(--lime);
 }
 .approach__item h4 {

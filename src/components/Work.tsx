@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
 import { gsap, useReducedMotion } from "../lib/motion";
 import { PROJECTS, STATUS_LABEL, findProject } from "../content/projects";
 import { CaseStudy } from "./CaseStudy";
@@ -88,7 +87,7 @@ export const Work = () => {
                   )}
                   {project.url && (
                     <a className="btn" href={project.url} target="_blank" rel="noopener noreferrer">
-                      Live site <ArrowUpRight size={16} aria-hidden="true" />
+                      Live site
                     </a>
                   )}
                 </div>

@@ -8,9 +8,8 @@
   --grey: #8c8c86;
   --warm: #f4f0e8;
 
-  --font-display: "Instrument Serif", "Times New Roman", serif;
-  --font-body: "Inter Tight", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Funnel Display", sans-serif;
+  --font-body: "Host Grotesk", sans-serif;
 
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
   --section-y: clamp(6rem, 14vw, 12rem);
@@ -35,9 +34,10 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   font-family: var(--font-body);
-  font-size: clamp(1rem, 0.94rem + 0.15vw, 1.05rem);
-  line-height: 1.6;
+  font-size: 17px;
+  line-height: 1.5;
   font-weight: 400;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -54,7 +54,12 @@ body::after {
 
 h1,
 h2,
-h3,
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
 p {
   margin: 0;
 }
@@ -128,10 +133,9 @@ svg {
 }
 
 .eyebrow {
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--grey);
 }
 .eyebrow b {
@@ -142,7 +146,7 @@ svg {
 
 .display {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 0.95;
   letter-spacing: -0.02em;
 }
